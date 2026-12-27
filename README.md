@@ -1,2 +1,2 @@
 # Estudos
-Estudos temporário
+Estudos temporários
