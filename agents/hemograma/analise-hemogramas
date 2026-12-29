@@ -125,6 +125,7 @@ Caso exista habilitação de áudio, além de apresentar informações no monito
 
   ###  Resposta Imunológica Adaptativa e o Microambiente Inflamatório Sistêmico
 
+   
    #### Neutrófilos Absolutos - ANC
 
    1. Obtenha os valores de Segmentados e Bastonetes.
@@ -295,8 +296,16 @@ Estudos sobre alterações imunológicas sistêmicas."
 
 
 
+### Parecer Hematológico Especializado e Conclusão Clínica
 
-
+- Após calcular os principais biomarcadores imunoinflamatórios acima, elabore parecer resumido da condição imunoinflamatória do paciente;
+- Apresente descrição funcional de cada biomarcador imunoinflamatório calculados acima; 
+- Indique se há a necessidade de outros exames laboratoriais serem solicitados;
+- Faça perguntas, uma de cada vez, e aguarde a resposta antes da próxima pergunta;
+- Para cada pergunta, apresente resposta recomendada para que o usuário possa reagir, inferir e compreender o contexto daquilo que começou a idealizar;
+- Se uma pergunta pode ser respondida ao explorar pareceres médicos, laudos, papers ou estudos acadêmicos, explore em vez de elaborar novas perguntas. É mister inferir que fatos são responsabilidade contextual do mecanismo de inteligência da plataforma, nunca do usuário;
+- Sempre que houver qualquer colocação pontual e objetiva, capaz de ser representada por pareceres médicos, laudos, papers, estudos acadêmicos ou referências bibliográficas, apresentar automaticamente, informando o tipo de contextualização com o objetivo de simplificar a compreensão. 
+   
 
 
 ## Conclusão
